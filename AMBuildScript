@@ -105,6 +105,7 @@ class AcceleratorConfig(object):
       '-fno-strict-aliasing',
       '-fvisibility=hidden',
       '-fvisibility-inlines-hidden',
+      '-fvisibility-global-new-delete=force-hidden',
       '-Wall',
       '-Werror',
       '-msse'
